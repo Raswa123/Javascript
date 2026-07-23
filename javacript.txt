@@ -1,0 +1,150 @@
+Javascript
+-----------------
+- js is a high-level programming language used to make webpage dynamic.
+- node.js: provide js runtime environment + js libraries.
+- basic concepts in js
+    -console.log(): used to display content.
+    -data types: tell the computer what kind of information you are working with.
+    -2 types:   
+            -Primitive data type: They store simple values.
+             -Number: any number, Ex:256,4.5,1233.45
+             -String: text or words, Ex:"a","hello"
+             -boolean: true or false
+             -undefined: a varible with no value yet, ex: let x // x is undefined.
+             -null: Mean 'no value'
+             -bigInt: used to store very large integers that are larger than the maximum safe integer supported by the number type.
+             -Symbol: a unique and immutable value, every symbol is different, even if it has same description.
+             -Non-Primitive data types: store more complex data.
+                -Array: list of values.
+                -Object: collection of data ({key:value}pair)
+-identifier: a unique name created by the programmer to define variable, class, functions etc.
+        -rules for creating identifier:
+            -can have letters(uppercase, lowercase),digits and underscore.
+            -cannot use keywords as identifier.
+-Keywords: reserved words, Ex: if, for, var, let etc.
+-Hoisting: it is a javascript behaviour where variable and functions declaration remove to the top of their scope during 
+the compilation phase.
+scope: refers to where a variable can be accessed in your code.
+    -global sope: a variable declared outside any function or block is in the global scope. it can accessed from anywhere in the program.
+    -function scope: variable declared inside a function are only accessed within a function.
+    -block scope: variable declared inside a block({ }) are only accessed within the function. 
+-Variable: used to hold data temporarly
+
+        -variable creation in js 
+            -using var keywords
+                -syntax: var variable_name/var variable_name=value
+            -using let keywords
+            -using const keyword                           
+
+joining different types of datas in js
+    -using comma(,)
+    -using concatenation property(+)
+    -using template literal (``)
+
+Operator in js
+
+    -Assignment operator (=): used to assign values
+    -Arithmetic Operators
+
+        -  + addition
+        -  - Substraction
+        -  * Multiplication
+        -  / Division
+        -  % Modulus
+        -  ** Exponentiation
+
+-Relational Operators
+    - < (less than)
+    - <= (less than or equal)
+    - > (greater than)
+    - >= (greater than or equal)
+    - != (not equal)
+    - == (equal)(value only)
+    - === (strict equal)(value+type)
+
+- Logical Operators
+    - && (AND)
+    - || (OR)
+    - ! (NOT)
+- Unary Operators: works with a single operand.
+    - increment (++)
+    - decrement (--)
+-shorthand Operators
+    - +=
+    - -=
+    - *=
+    - /=
+    - %=
+
+
+
+-switch
+    -truthy operator:
+        -condition &&
+
+    -ternary operator:
+        -
+
+
+
+
+
+Feature                   var                              let                              const
+-----------------------------------------------------------------------------------------------------
+scope                     function                         block                            block
+can be re-declared        YES                              YES                              NO
+can re-initialized        YES                              YES                              YES
+hoisted                   YES(initialized as undefined)    YES(with no value)               YES(no value)
+can be re-assignment      YES                              YES                              NO
+
+
+-Function: a function is a reusable block of code that perform a specifc task. it runs only when it is called.
+-syntax: function function_name(parameters){
+    code to be executed
+}
+-return: The return statement ends the execution of a function and returns a value to the caller.
+
+    -Types of function
+        1. Named function/ function declaration.
+            Function is declared using the function keyword.
+        2. Function Expression
+            a function is assigned to a variable.
+        3. Arrow function
+        4. Callback function    
+            a function passed as a argument to another function. it is executed later.
+        5. Anoymous function
+            A function without a name. it is often used as an argument to another function.
+        6. Predefined functions/ Built in functions
+            functions that are already provided by javascript. we do not need to create them. we can use them directly.
+            ex. console.log(), Math.floor(), Number()
+        7. Nested function
+            a function that is defined inside another function. 
+            it can access the variables of its outer function and can only be called from within the outer function.
+        8. Closure property
+            property by which a nested function can access and remember the variables of its outer function, 
+            even after the outer function has completed execution.
+        9. Recursive function
+             a function that calls itself repeatedly until a specific condition is met. 
+             a recursive function must have:
+             -base condition: stops the recursion.
+             -recursive call: function call itself. 
+
+
+-Array
+    - Array is a data structure in js that allows us to store multiple values of 'any data type' in a single variable.
+        syntax: variable_name=[] / variable_name=[value1, value2,.....]
+        -type of an array is object.
+        -index: position number used to identify and access elemnts in an array.
+        -accessing array element: array_name[index]
+        -find total elemnts stored in an array: use array_name.length
+
+    -Accessing array elements:
+        -using for loop
+        -using for-of loop
+        -using for-in loop
+
+-Array methods: built-in methods to manipulate array elements:
+    -push(item):inserts data at end of an array.
+    -unshift(item):inserts data at beginning of an array.
+    -pop():removes last elemnt from an array.
+    -shift():removes first element from an array.
